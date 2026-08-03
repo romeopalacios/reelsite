@@ -1,4 +1,3 @@
-\
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -11,6 +10,15 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("open");
     menuButton.setAttribute("aria-expanded", "false");
+  });
+});
+
+// Bring project links directly to the contact form and make it ready to type.
+document.querySelectorAll('a[href="#contact"]').forEach(link => {
+  link.addEventListener("click", () => {
+    window.setTimeout(() => {
+      document.querySelector(".contact-form input")?.focus({ preventScroll: true });
+    }, 650);
   });
 });
 

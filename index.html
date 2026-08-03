@@ -308,22 +308,26 @@
         </div>
       </div>
 
-      <form class="contact-form">
+      <form class="contact-form" aria-label="Project contact form">
         <div class="field">
           <label for="name">Name</label>
-          <input id="name" type="text" required />
+          <input id="name" name="name" type="text" autocomplete="name" required />
         </div>
         <div class="field">
           <label for="email">Email</label>
-          <input id="email" type="email" required />
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field full">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Optional" />
         </div>
         <div class="field full">
           <label for="company">Company / Production</label>
-          <input id="company" type="text" />
+          <input id="company" name="company" type="text" autocomplete="organization" />
         </div>
         <div class="field">
           <label for="project">Project type</label>
-          <select id="project" required>
+          <select id="project" name="project" required>
             <option value="">Select one</option>
             <option>Commercial / Brand</option>
             <option>Film / Documentary</option>
@@ -335,11 +339,11 @@
         </div>
         <div class="field">
           <label for="deadline">Target deadline</label>
-          <input id="deadline" type="text" placeholder="e.g. August 28" />
+          <input id="deadline" name="deadline" type="text" placeholder="e.g. August 28" />
         </div>
         <div class="field full">
           <label for="message">Tell us about the project</label>
-          <textarea id="message" rows="6" required></textarea>
+          <textarea id="message" name="message" rows="6" required></textarea>
         </div>
         <button type="submit">Send project brief</button>
       </form>
