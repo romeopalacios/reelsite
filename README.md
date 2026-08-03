@@ -50,7 +50,7 @@ Example:
 
 Replace:
 
-- Northline Sound with your group or company name
+- JRSounds with your group or company name
 - Demo titles with your actual songs
 - Placeholder email and social links
 - Generic testimonial with a real quote
